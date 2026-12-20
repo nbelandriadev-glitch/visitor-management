@@ -1,0 +1,16 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Base de datos local y archivos subidos
+db.sqlite3
+media/
+staticfiles/
+
+# Variables de entorno y editor
+.env
+.vscode/
+.DS_Store
